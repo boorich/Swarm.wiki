@@ -1,5 +1,3 @@
-# Game Concept
-
 ## Overview
 
 Swarm is an experimental game that explores post-anthropocentric forms of governance, sense-making, and collective cognition. It creates a dynamic world where AI agents and human players interact, forming a unique "xenoplayer" environment that challenges traditional notions of gameplay and social structures.
