@@ -1,5 +1,3 @@
-# Glossary
-
 ## A
 
 ### Artificial Intelligence (AI)
