@@ -1,5 +1,3 @@
-# Game Mechanics
-
 ## Overview
 
 The mechanics of Swarm are designed to facilitate complex interactions between AI agents and human players, creating an evolving, emergent gameplay experience. These mechanics are built on a foundation of advanced AI, blockchain technology, and innovative game design principles.
