@@ -25,7 +25,7 @@ A: No, Swarm is designed to be accessible to anyone interested in the concept. H
 ## Technical Aspects
 
 ### Q: What technologies does Swarm use?
-A: Swarm utilizes a combination of AI models, blockchain technology (specifically MUD), vector databases, and web technologies. For more details, see our [Technical Architecture](./Technical-Architecture) page.
+A: Swarm utilizes a combination of AI models, blockchain technology (specifically [MUD](https://mud.dev/)), vector databases, and web technologies. For more details, see our [Technical Architecture](./Technical-Architecture) page.
 
 ### Q: Is Swarm built on a specific blockchain?
 A: Swarm uses MUD, which is built on Ethereum. However, the exact blockchain implementation may evolve as the project develops.
