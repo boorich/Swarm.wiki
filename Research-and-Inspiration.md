@@ -1,5 +1,3 @@
-# Research and Inspiration
-
 ## Overview
 
 Swarm draws inspiration from a wide range of fields, including artificial intelligence, game theory, sociology, and complex systems theory. This page outlines some of the key concepts, research papers, and related projects that inform our work.
