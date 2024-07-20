@@ -6,8 +6,6 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 
 ## Phase 1: Conceptualization and Proof of Concept
 
-**Estimated Timeline: 3-6 months**
-
 - [x] Define core game concept and objectives
 - [x] Outline basic technical architecture
 - [ ] Create project wiki and documentation
@@ -17,8 +15,6 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 - [ ] Establish community channels (Discord, Twitter, etc.)
 
 ## Phase 2: Core Systems Development
-
-**Estimated Timeline: 6-9 months**
 
 - [ ] Enhance AI Town integration with custom features
 - [ ] Develop comprehensive MUD-based game state system
@@ -30,8 +26,6 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 
 ## Phase 3: Enhanced Gameplay and Emergent Systems
 
-**Estimated Timeline: 9-12 months**
-
 - [ ] Implement complex decision-making processes for AI agents
 - [ ] Develop systems for emergent economic and cultural behaviors
 - [ ] Create tools for players to analyze and influence the game world
@@ -41,8 +35,6 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 
 ## Phase 4: Refinement and Scaling
 
-**Estimated Timeline: 6-9 months**
-
 - [ ] Optimize performance and scalability of all systems
 - [ ] Enhance security measures and conduct thorough audits
 - [ ] Develop more sophisticated visualization tools for complex data
@@ -51,8 +43,6 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 - [ ] Prepare for public launch
 
 ## Phase 5: Public Launch and Ongoing Development
-
-**Estimated Timeline: Ongoing**
 
 - [ ] Official public launch of Swarm
 - [ ] Continuous monitoring and adjustment of game dynamics
