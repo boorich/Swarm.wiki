@@ -1,5 +1,3 @@
-# Development Roadmap
-
 ## Overview
 
 The Swarm project is an ambitious undertaking that will be developed in phases. This roadmap outlines our current plans and major milestones. As an experimental project, this roadmap is subject to change based on discoveries, challenges, and community input.
