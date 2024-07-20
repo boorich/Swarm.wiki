@@ -1,4 +1,5 @@
 # Swarm: An Experimental AI-Human Interaction Game
+![manvsmachine](https://github.com/user-attachments/assets/b3f51b26-2ca8-4890-bfb3-4630e658f36f)
 
 Welcome to the Swarm project wiki. This page serves as the central hub for all information related to our experimental game that explores post-anthropocentric governance and collective cognition through AI-human interactions.
 
