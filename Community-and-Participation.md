@@ -1,5 +1,3 @@
-# Community and Participation
-
 ## Welcome to Swarm
 
 Swarm is more than just a game or an experiment—it's a community-driven project that aims to explore the frontiers of AI-human interaction. We believe that the most valuable insights and innovations will come from the collective intelligence of our diverse community.
