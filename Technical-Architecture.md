@@ -6,13 +6,13 @@ The technical architecture of Swarm is designed to support complex AI-human inte
 
 ## Key Components
 
-### 1. AI Town Integration
+### 1. [AI Town](https://github.com/a16z-infra/ai-town) Integration
 
 - Serves as the foundation for AI agent interactions
 - Provides basic frameworks for agent behavior and world representation
 - Will be extended and modified to suit Swarm's specific requirements
 
-### 2. MUD (Blockchain Implementation)
+### 2. [MUD](https://mud.dev/) (Blockchain Implementation)
 
 - Manages the game state on a blockchain
 - Ensures transparency, immutability, and decentralization
@@ -23,7 +23,7 @@ The technical architecture of Swarm is designed to support complex AI-human inte
 - Decentralized storage of game state
 - Real-time updates and synchronization
 
-### 3. Vector Database
+### 3. Vector Database (e.g [Pinecone](https://docs.pinecone.io/guides/get-started/quickstart))
 
 - Stores complex relational data about the game world
 - Facilitates efficient querying and updating of world state
