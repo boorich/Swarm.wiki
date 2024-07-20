@@ -1,5 +1,3 @@
-# Funding and Tokenomics
-
 ## Overview
 
 Swarm takes an unconventional approach to funding and value distribution, aligning with our experimental nature. We're not seeking traditional investment but rather community buy-in and participation. Our goal is to create a self-sustaining ecosystem that rewards contribution and fuels ongoing development and research.
