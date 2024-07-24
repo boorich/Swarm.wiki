@@ -41,5 +41,3 @@ Swarm is more than just a game or an experiment—it's a community-driven projec
 - Share your Swarm experiences on social media.
 - Write blog posts or articles about your insights from participating in Swarm.
 - Introduce Swarm to relevant communities and potential collaborators.
-
-## Parti
