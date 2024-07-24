@@ -6,7 +6,7 @@ The Swarm project is an ambitious undertaking that will be developed in phases. 
 
 - [x] Define core game concept and objectives
 - [x] Outline basic technical architecture
-- [ ] Create project wiki and documentation
+- [x] Create project wiki and documentation
 - [ ] Develop simple prototype using AI Town
 - [ ] Implement basic MUD integration for state management
 - [ ] Create initial AI agent models with basic interaction capabilities
